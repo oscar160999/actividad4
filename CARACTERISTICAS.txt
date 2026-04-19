@@ -1,0 +1,129 @@
+# 🎮 GAMEPEDIA - CARRITO DE COMPRAS
+
+## ✨ CARACTERÍSTICAS PRINCIPALES
+
+### 🏪 Catálogo de Juegos
+- 12 juegos con imágenes reales
+- Precios: \.99 a \.99
+- Calificaciones: 4.1 a 4.9 ⭐
+- Géneros variados (RPG, Action, Fighting, etc.)
+- Compatible con PC, PlayStation, Xbox, Nintendo Switch
+
+### 🛒 CARRITO DE COMPRAS
+✅ Agregar juegos al carrito
+✅ Ver cantidad de artículos (badge en navbar)
+✅ Cambiar cantidad (+/- botones)
+✅ Eliminar artículos
+✅ Cálculo automático de totales
+✅ Impuestos incluidos (10%)
+✅ Botón para proceder al pago
+✅ Vaciar carrito completo
+
+### 📱 INTERFAZ
+✅ Diseño responsive (Desktop, Tablet, Mobile)
+✅ Tema oscuro con acentos púrpura
+✅ Animaciones suaves en hover
+✅ Navbar sticky
+✅ Grid adaptativo
+
+### 💾 DATOS PERSISTENTES
+✅ Carrito se guarda en localStorage
+✅ Favoritos se guardan en localStorage
+✅ Los datos persisten al cerrar el navegador
+
+### 🔗 RUTAS DISPONIBLES
+- / → Inicio (catálogo)
+- /game/:id → Detalles del juego
+- /cart → Mi carrito 🛒
+- /favorites → Mis favoritos ❤️
+
+---
+
+## 📊 JUEGOS INCLUIDOS
+
+1. Elden Ring - \.99 ⭐4.5
+2. The Legend of Zelda: Breath of the Wild - \.99 ⭐4.8
+3. Cyberpunk 2077 - \.99 ⭐4.2
+4. Hogwarts Legacy - \.99 ⭐4.4
+5. Starfield - \.99 ⭐4.1
+6. Baldurs Gate 3 - \.99 ⭐4.7
+7. Final Fantasy XVI - \.99 ⭐4.3
+8. Street Fighter 6 - \.99 ⭐4.6
+9. The Witcher 3 - \.99 ⭐4.9
+10. Hollow Knight: Silksong - \.99 ⭐4.4
+11. God of War Ragnarök - \.99 ⭐4.8
+12. Persona 5 Royal - \.99 ⭐4.7
+
+---
+
+## 🎯 CÓMO USAR
+
+### Agregar al Carrito
+1. Haz clic en "🛒 Agregar al carrito" en cualquier tarjeta
+2. O desde la página de detalles del juego
+
+### Ver Carrito
+1. Haz clic en el icono 🛒 en la navbar (arriba derecha)
+2. Verás todos los artículos con precio total
+
+### Cambiar Cantidad
+1. En la página del carrito
+2. Usa los botones +/- junto a cada juego
+3. O escribe la cantidad directamente
+
+### Favoritos
+1. Desde la página de detalles del juego
+2. Haz clic en "❤️ Agregar a Favoritos"
+3. Accede desde el navbar en "❤️ Favoritos"
+
+---
+
+## 🛠️ TECNOLOGÍAS
+
+- React 18
+- Vite (herramienta de build rápida)
+- React Router v6
+- Context API (gestión de estado)
+- CSS3 (gradientes, animaciones, flexbox, grid)
+
+---
+
+## 📝 ESTRUCTURA DE ARCHIVOS
+
+src/
+├── components/
+│   ├── Navbar.jsx + Navbar.css
+│   └── GameCard.jsx + GameCard.css
+├── pages/
+│   ├── Home.jsx
+│   ├── Cart.jsx + Cart.css          ← NUEVO
+│   ├── GameDetails.jsx + GameDetails.css
+│   └── Favorites.jsx + Favorites.css
+├── context/
+│   └── CartContext.jsx              ← NUEVO
+├── App.jsx
+├── main.jsx
+└── index.css
+
+---
+
+## ⚙️ CONFIGURACIÓN DEL CARRITO
+
+El carrito usa Context API + localStorage:
+- CartContext.jsx gestiona el estado global
+- localStorage persiste los datos
+- Funciones: addToCart, removeFromCart, updateQuantity
+
+---
+
+## 🚀 COMANDOS
+
+npm run dev      → Inicia servidor (puerto 5173)
+npm run build    → Compila para producción
+npm run preview  → Vista previa del build
+
+---
+
+¡Listo para disfrutar tu tienda de videojuegos! 🎮🛒
+
+Hecho con ❤️ por Gordon

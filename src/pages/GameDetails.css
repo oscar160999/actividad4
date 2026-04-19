@@ -1,0 +1,264 @@
+/* GameDetails Styles */
+.game-details {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #ffffff;
+}
+
+.back-button {
+  background: rgba(139, 92, 246, 0.2);
+  color: #b366ff;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background: rgba(139, 92, 246, 0.4);
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
+}
+
+.details-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: linear-gradient(135deg, #1e1e2e 0%, #2d2d44 100%);
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.details-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  height: fit-content;
+}
+
+.details-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.details-image:hover img {
+  transform: scale(1.05);
+}
+
+.price-tag {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(135deg, #b366ff 0%, #8b5cf6 100%);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.details-content h1 {
+  font-size: 36px;
+  margin: 0 0 20px 0;
+  color: #ffffff;
+}
+
+.details-rating {
+  margin-bottom: 20px;
+}
+
+.rating-stars {
+  font-size: 24px;
+  color: #ffd700;
+  font-weight: bold;
+  background: rgba(255, 215, 0, 0.1);
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.details-info {
+  margin: 30px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.info-item label {
+  font-weight: bold;
+  color: #b366ff;
+  min-width: 150px;
+}
+
+.info-item span {
+  color: #a0a0b0;
+}
+
+.platforms-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.platform-tag {
+  background: rgba(139, 92, 246, 0.2);
+  color: #b366ff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.details-description {
+  margin: 30px 0;
+}
+
+.details-description h3 {
+  color: #b366ff;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.details-description p {
+  color: #a0a0b0;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.add-cart-btn,
+.wishlist-btn {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.add-cart-btn {
+  background: linear-gradient(135deg, #b366ff 0%, #8b5cf6 100%);
+  color: #ffffff;
+}
+
+.add-cart-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.4);
+}
+
+.add-cart-btn:active {
+  transform: translateY(0);
+}
+
+.add-cart-btn.added {
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  box-shadow: 0 8px 20px rgba(76, 175, 80, 0.4);
+}
+
+.wishlist-btn {
+  background: rgba(255, 107, 107, 0.2);
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+.wishlist-btn:hover {
+  background: rgba(255, 107, 107, 0.3);
+  transform: translateY(-2px);
+}
+
+.error {
+  text-align: center;
+  padding: 40px;
+  color: #ff6b6b;
+}
+
+.error h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.error button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.error button:hover {
+  background: #ff5252;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #a0a0b0;
+}
+
+@media (max-width: 768px) {
+  .details-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .details-content h1 {
+    font-size: 24px;
+  }
+
+  .rating-stars {
+    font-size: 18px;
+  }
+
+  .info-item {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .info-item label {
+    min-width: auto;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .add-cart-btn,
+  .wishlist-btn {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .price-tag {
+    font-size: 20px;
+    padding: 10px 15px;
+  }
+}
